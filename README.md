@@ -24,7 +24,7 @@
 | Worker/headless AI generation | 40.6h | 272.5h | 716.8h | 1168.2h |
 | Additive observed work | 42.3h | 296.8h | 876.6h | 1,764.7h |
 | Interactive sessions | 13 | 43 | 110 | 302 |
-| Worker sessions | 409 | 1,868 | 5,478 | 8,890 |
+| Worker sessions | 417 | 1,876 | 5,486 | 8,898 |
 
 _Input activity from linux-input-activity:idle-cutoff-300s; collection status: ok. Latest sample measured: terminal input only; no desktop session on this host. *365-day estimate uses observed calendar coverage._
 
@@ -38,31 +38,31 @@ _AI session 365-day totals cover 58 days of local assistant session history (not
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| gpt-6.1-sol | 174,612 | 411.6M | 32.7M | 20,179.7M | 0 | 98.0% | 3,743 | 820.1h |
+| gpt-6.1-sol | 174,601 | 411.6M | 32.7M | 20,170.0M | 0 | 98.0% | 3,748 | 821.0h |
 | gpt-6.1-terra | 16,875 | 69.0M | 2.3M | 1,188.1M | 0 | 94.5% | 885 | 72.4h |
-| gpt-6-luna | 3,260 | 54.3M | 1.0M | 140.3M | 0 | 72.1% | 1,340 | 15.3h |
+| gpt-6-luna | 3,261 | 54.4M | 1.0M | 140.3M | 0 | 72.1% | 1,341 | 15.3h |
 | gpt-5.6-sol | 349 | 1.1M | 56K | 48.6M | 0 | 97.7% | 3 | 2.0h |
 | claude-opus-5-5 | 18 | 0 | 0 | 0 | 0 | 0.0% | 18 | 0.0h |
 | gpt-6.2-sol | 13 | 196K | 1K | 411K | 0 | 67.6% | 1 | 0.0h |
 | gpt-6-astra | 3 | 48K | 888 | 0 | 0 | 0.0% | 3 | 0.0h |
-| **Total** | **195,130** | **536.4M** | **36.2M** | **21,557.3M** | **0** | **97.6%** | **5,763** | **909.9h** |
+| **Total** | **195,120** | **536.4M** | **36.2M** | **21,547.6M** | **0** | **97.6%** | **5,768** | **910.9h** |
 
-_22,130.0M total tokens processed. 97.6% cache hit rate._
+_22,120.3M total tokens processed. 97.6% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| gpt-6.1-sol | 302,606 | 737.7M | 55.5M | 33,080.8M | 0 | 97.8% | 6,740 | 1,335.6h |
+| gpt-6.1-sol | 303,125 | 739.0M | 55.6M | 33,148.0M | 0 | 97.8% | 6,748 | 1,338.4h |
 | gpt-6.1-terra | 16,875 | 69.0M | 2.3M | 1,188.1M | 0 | 94.5% | 885 | 72.4h |
-| gpt-6-luna | 4,528 | 79.8M | 1.7M | 185.2M | 0 | 69.9% | 1,779 | 20.0h |
+| gpt-6-luna | 4,530 | 80.0M | 1.7M | 185.2M | 0 | 69.8% | 1,781 | 20.0h |
 | gpt-5.6-sol | 417 | 1.9M | 73K | 58.1M | 0 | 96.8% | 5 | 3.1h |
 | claude-opus-5-5 | 19 | 0 | 0 | 0 | 0 | 0.0% | 19 | 0.0h |
 | gpt-6.2-sol | 13 | 196K | 1K | 411K | 0 | 67.6% | 1 | 0.0h |
 | gpt-6-astra | 6 | 104K | 2K | 0 | 0 | 0.0% | 6 | 0.0h |
-| **Total** | **324,464** | **888.8M** | **59.8M** | **34,512.9M** | **0** | **97.5%** | **9,096** | **1,431.2h** |
+| **Total** | **324,985** | **890.3M** | **59.9M** | **34,580.1M** | **0** | **97.5%** | **9,104** | **1,434.1h** |
 
-_35,461.6M total tokens processed. 97.5% cache hit rate._
+_35,530.4M total tokens processed. 97.5% cache hit rate._
 <!-- STATS-END -->
 
 <!-- PROJECTS-START -->
@@ -106,7 +106,7 @@ _35,461.6M total tokens processed. 97.5% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-05 22:44 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-05 23:43 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
