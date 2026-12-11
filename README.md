@@ -40,16 +40,16 @@ _Assistant session sources: OpenCode, OpenCode 2._
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| gpt-6.1-sol | 147,584 | 349.4M | 27.2M | 16,983.6M | 0 | 98.0% | 3,405 | 705.7h |
-| gpt-6.1-terra | 11,757 | 45.4M | 1.6M | 842.7M | 0 | 94.9% | 574 | 54.5h |
-| gpt-6-luna | 2,315 | 39.1M | 753K | 80.6M | 0 | 67.3% | 1,043 | 10.7h |
+| gpt-6.1-sol | 147,110 | 348.4M | 27.1M | 16,913.9M | 0 | 98.0% | 3,399 | 703.0h |
+| gpt-6.1-terra | 11,741 | 45.2M | 1.6M | 842.0M | 0 | 94.9% | 572 | 54.4h |
+| gpt-6-luna | 2,311 | 38.9M | 750K | 80.6M | 0 | 67.5% | 1,040 | 10.7h |
 | gpt-5.6-sol | 222 | 555K | 32K | 28.6M | 0 | 98.1% | 2 | 1.6h |
 | gpt-6.2-sol | 13 | 196K | 1K | 411K | 0 | 67.6% | 1 | 0.0h |
 | claude-opus-5-5 | 10 | 0 | 0 | 0 | 0 | 0.0% | 10 | 0.0h |
 | gpt-6-astra | 1 | 9K | 5 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **161,902** | **434.8M** | **29.6M** | **17,936.1M** | **0** | **97.6%** | **4,871** | **772.5h** |
+| **Total** | **161,408** | **433.4M** | **29.5M** | **17,865.7M** | **0** | **97.6%** | **4,861** | **769.8h** |
 
-_18,400.6M total tokens processed. 97.6% cache hit rate._
+_18,328.7M total tokens processed. 97.6% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -70,9 +70,9 @@ _35,912.5M total tokens processed. 97.5% cache hit rate._
 
 | Harness | Requests (30d) | Tokens (30d) | Requests (all time) | Tokens (all time) | Sessions (all time) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| OpenCode | 161,876 | 18,398.8M | 328,555 | 35,910.7M | 9,278 |
+| OpenCode | 161,382 | 18,326.9M | 328,555 | 35,910.7M | 9,278 |
 | OpenCode 2 | 26 | 1.7M | 26 | 1.7M | 1 |
-| **Total** | **161,902** | **18,400.6M** | **328,581** | **35,912.5M** | **9,279** |
+| **Total** | **161,408** | **18,328.7M** | **328,581** | **35,912.5M** | **9,279** |
 
 _Counts combine local harness logs across installed coding assistants (OpenCode, OpenCode 2, Antigravity, agy, Claude Code, Codex, Amp, Hermes, Pi, Gemini CLI). Terminal multiplexers such as Herdr attribute usage to each underlying harness without double-counting._
 <!-- STATS-END -->
@@ -118,7 +118,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-11 12:34 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-11 13:34 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
