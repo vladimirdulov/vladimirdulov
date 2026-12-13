@@ -40,17 +40,17 @@ _Assistant session sources: OpenCode, OpenCode 2._
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| gpt-6.1-sol | 142,932 | 338.1M | 26.2M | 16,491.3M | 0 | 98.0% | 3,341 | 684.5h |
-| gpt-6.1-terra | 7,510 | 29.0M | 1.0M | 517.4M | 0 | 94.7% | 388 | 38.7h |
-| gpt-6-luna | 2,182 | 36.7M | 720K | 77.3M | 0 | 67.8% | 996 | 10.2h |
-| gpt-6.3-astra | 535 | 2.3M | 125K | 25.2M | 0 | 91.4% | 51 | 1.7h |
+| gpt-6.1-sol | 142,885 | 337.9M | 26.2M | 16,488.4M | 0 | 98.0% | 3,339 | 684.2h |
+| gpt-6.1-terra | 7,426 | 28.6M | 1.0M | 510.1M | 0 | 94.7% | 383 | 38.4h |
+| gpt-6-luna | 2,180 | 36.7M | 720K | 77.3M | 0 | 67.8% | 994 | 10.2h |
+| gpt-6.3-astra | 547 | 2.4M | 127K | 25.7M | 0 | 91.3% | 53 | 1.8h |
 | gpt-5.6-sol | 30 | 209K | 5K | 1.8M | 0 | 89.9% | 1 | 0.2h |
 | gpt-6.2-sol | 13 | 196K | 1K | 411K | 0 | 67.6% | 1 | 0.0h |
 | claude-opus-5-5 | 10 | 0 | 0 | 0 | 0 | 0.0% | 10 | 0.0h |
 | gpt-6-astra | 1 | 9K | 5 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **153,213** | **406.7M** | **28.2M** | **17,113.6M** | **0** | **97.7%** | **4,635** | **735.4h** |
+| **Total** | **153,092** | **406.1M** | **28.1M** | **17,103.8M** | **0** | **97.7%** | **4,628** | **734.9h** |
 
-_17,548.6M total tokens processed. 97.7% cache hit rate._
+_17,538.2M total tokens processed. 97.7% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -59,22 +59,22 @@ _17,548.6M total tokens processed. 97.7% cache hit rate._
 | gpt-6.1-sol | 306,692 | 748.5M | 56.2M | 33,519.3M | 0 | 97.8% | 6,895 | 1,355.5h |
 | gpt-6.1-terra | 16,875 | 69.0M | 2.3M | 1,188.1M | 0 | 94.5% | 885 | 72.4h |
 | gpt-6-luna | 4,613 | 81.4M | 1.7M | 185.5M | 0 | 69.5% | 1,859 | 20.3h |
-| gpt-6.3-astra | 535 | 2.3M | 125K | 25.2M | 0 | 91.4% | 51 | 1.7h |
+| gpt-6.3-astra | 547 | 2.4M | 127K | 25.7M | 0 | 91.3% | 53 | 1.8h |
 | gpt-5.6-sol | 417 | 1.9M | 73K | 58.1M | 0 | 96.8% | 5 | 3.1h |
 | claude-opus-5-5 | 20 | 0 | 0 | 0 | 0 | 0.0% | 20 | 0.0h |
 | gpt-6.2-sol | 13 | 196K | 1K | 411K | 0 | 67.6% | 1 | 0.0h |
 | gpt-6-astra | 6 | 104K | 2K | 0 | 0 | 0.0% | 6 | 0.0h |
-| **Total** | **329,171** | **903.6M** | **60.6M** | **34,976.8M** | **0** | **97.5%** | **9,377** | **1,453.1h** |
+| **Total** | **329,183** | **903.7M** | **60.6M** | **34,977.3M** | **0** | **97.5%** | **9,379** | **1,453.1h** |
 
-_35,941.1M total tokens processed. 97.5% cache hit rate._
+_35,941.7M total tokens processed. 97.5% cache hit rate._
 
 ## AI Harness Usage
 
 | Harness | Requests (30d) | Tokens (30d) | Requests (all time) | Tokens (all time) | Sessions (all time) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| OpenCode | 152,668 | 17,519.2M | 328,626 | 35,911.7M | 9,341 |
-| OpenCode 2 | 545 | 29.3M | 545 | 29.3M | 36 |
-| **Total** | **153,213** | **17,548.6M** | **329,171** | **35,941.1M** | **9,377** |
+| OpenCode | 152,536 | 17,508.3M | 328,627 | 35,911.7M | 9,342 |
+| OpenCode 2 | 556 | 29.9M | 556 | 29.9M | 37 |
+| **Total** | **153,092** | **17,538.2M** | **329,183** | **35,941.7M** | **9,379** |
 
 _Counts combine local harness logs across installed coding assistants (OpenCode, OpenCode 2, Antigravity, agy, Claude Code, Codex, Amp, Hermes, Pi, Gemini CLI). Terminal multiplexers such as Herdr attribute usage to each underlying harness without double-counting._
 <!-- STATS-END -->
@@ -120,7 +120,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-13 00:09 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-13 01:00 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
