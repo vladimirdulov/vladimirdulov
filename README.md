@@ -17,14 +17,14 @@
 
 | Metric | Yesterday | Prior 7 Days | Prior 28 Days | Prior 365 Days |
 | --- | ---: | ---: | ---: | ---: |
-| Input activity (Linux) | 0.3h | 6.6h | 19.8h | ~453h* |
-| Interactive human attention | 0.0h | 0.0h | 6.2h | 90.8h |
-| Interactive AI generation | 0.4h | 1.9h | 58.8h | 444.3h |
-| Worker-classified human attention | 0.0h | 0.1h | 24.8h | 73.6h |
-| Worker/headless AI generation | 1.4h | 17.1h | 659.5h | 1231.3h |
-| Additive observed work | 1.8h | 19.2h | 749.1h | 1,834.7h |
-| Interactive sessions | 3 | 16 | 106 | 318 |
-| Worker sessions | 119 | 358 | 4,464 | 9,263 |
+| Input activity (Linux) | 0h | 4.5h | 17.7h | ~442h* |
+| Interactive human attention | 0.0h | 0.0h | 3.9h | 90.8h |
+| Interactive AI generation | 0.5h | 2.5h | 53.4h | 444.8h |
+| Worker-classified human attention | 0.0h | 0.0h | 23.5h | 73.6h |
+| Worker/headless AI generation | 5.3h | 8.9h | 646.5h | 1236.5h |
+| Additive observed work | 5.8h | 11.4h | 727.0h | 1,840.5h |
+| Interactive sessions | 4 | 20 | 107 | 322 |
+| Worker sessions | 81 | 376 | 4,416 | 9,344 |
 
 _Input activity from linux-input-activity:idle-cutoff-300s; collection status: ok. Latest sample measured: terminal input only; no desktop session on this host. *365-day estimate uses observed calendar coverage._
 
@@ -32,7 +32,7 @@ _Periods are completed local calendar days ending at midnight; today is excluded
 
 _Human attention is unioned wall-clock time, so overlapping sessions are not double-counted. AI generation is additive machine work across sessions; it is not wall-clock concurrency._
 
-_AI session 365-day totals cover 66 days of local assistant session history (not extrapolated)._
+_AI session 365-day totals cover 67 days of local assistant session history (not extrapolated)._
 
 _Assistant session sources: OpenCode, OpenCode 2._
 
@@ -41,14 +41,14 @@ _Assistant session sources: OpenCode, OpenCode 2._
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | gpt-6.1-sol | 141,185 | 332.5M | 25.9M | 16,331.1M | 0 | 98.0% | 3,302 | 675.5h |
-| gpt-6.1-terra | 6,520 | 24.8M | 932K | 444.1M | 0 | 94.7% | 334 | 34.5h |
-| gpt-6-luna | 2,163 | 36.3M | 715K | 77.3M | 0 | 68.0% | 979 | 10.1h |
+| gpt-6.1-terra | 6,519 | 24.8M | 932K | 444.1M | 0 | 94.7% | 333 | 34.5h |
+| gpt-6-luna | 2,162 | 36.3M | 715K | 77.3M | 0 | 68.0% | 978 | 10.1h |
 | gpt-6.3-astra | 1,987 | 7.2M | 473K | 142.1M | 0 | 95.2% | 127 | 7.5h |
 | gpt-5.6-sol | 30 | 209K | 5K | 1.8M | 0 | 89.9% | 1 | 0.2h |
 | gpt-6.2-sol | 13 | 196K | 1K | 411K | 0 | 67.6% | 1 | 0.0h |
 | claude-opus-5-5 | 10 | 0 | 0 | 0 | 0 | 0.0% | 10 | 0.0h |
 | gpt-6-astra | 1 | 9K | 5 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **151,909** | **401.3M** | **28.0M** | **16,997.0M** | **0** | **97.7%** | **4,603** | **727.9h** |
+| **Total** | **151,907** | **401.3M** | **28.0M** | **16,997.0M** | **0** | **97.7%** | **4,601** | **727.9h** |
 
 _17,426.4M total tokens processed. 97.7% cache hit rate._
 
@@ -72,9 +72,9 @@ _36,063.3M total tokens processed. 97.5% cache hit rate._
 
 | Harness | Requests (30d) | Tokens (30d) | Requests (all time) | Tokens (all time) | Sessions (all time) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| OpenCode | 149,935 | 17,275.1M | 328,658 | 35,912.1M | 9,373 |
+| OpenCode | 149,933 | 17,275.1M | 328,658 | 35,912.1M | 9,373 |
 | OpenCode 2 | 1,974 | 151.2M | 1,974 | 151.2M | 89 |
-| **Total** | **151,909** | **17,426.4M** | **330,632** | **36,063.3M** | **9,462** |
+| **Total** | **151,907** | **17,426.4M** | **330,632** | **36,063.3M** | **9,462** |
 
 _Counts combine local harness logs across installed coding assistants (OpenCode, OpenCode 2, Antigravity, agy, Claude Code, Codex, Amp, Hermes, Pi, Gemini CLI). Terminal multiplexers such as Herdr attribute usage to each underlying harness without double-counting._
 <!-- STATS-END -->
@@ -120,7 +120,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-13 23:28 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-14 00:17 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
