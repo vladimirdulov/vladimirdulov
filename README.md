@@ -43,14 +43,14 @@ _Assistant session sources: OpenCode, OpenCode 2._
 | gpt-6.1-sol | 133,553 | 312.4M | 24.7M | 15,622.1M | 0 | 98.0% | 3,118 | 632.9h |
 | gpt-6.3-astra | 8,531 | 24.4M | 2.1M | 620.9M | 0 | 96.2% | 459 | 29.7h |
 | gpt-6-luna | 1,722 | 30.5M | 626K | 58.0M | 0 | 65.6% | 856 | 8.7h |
-| gpt-6.1-terra | 1,542 | 5.9M | 216K | 107.8M | 0 | 94.7% | 80 | 7.9h |
+| gpt-6.1-terra | 1,434 | 5.6M | 196K | 102.5M | 0 | 94.8% | 74 | 7.6h |
 | gpt-5.6-sol | 107 | 437K | 14K | 7.3M | 0 | 94.4% | 2 | 0.4h |
 | gpt-6.2-sol | 13 | 196K | 1K | 411K | 0 | 67.6% | 1 | 0.0h |
 | claude-opus-5-5 | 7 | 0 | 0 | 0 | 0 | 0.0% | 7 | 0.0h |
 | gpt-6-astra | 1 | 9K | 5 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **145,476** | **374.1M** | **27.7M** | **16,416.7M** | **0** | **97.8%** | **4,381** | **679.7h** |
+| **Total** | **145,368** | **373.7M** | **27.7M** | **16,411.4M** | **0** | **97.8%** | **4,375** | **679.4h** |
 
-_16,818.6M total tokens processed. 97.8% cache hit rate._
+_16,812.8M total tokens processed. 97.8% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -72,9 +72,9 @@ _36,590.6M total tokens processed. 97.5% cache hit rate._
 
 | Harness | Requests (30d) | Tokens (30d) | Requests (all time) | Tokens (all time) | Sessions (all time) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| OpenCode | 137,394 | 16,185.1M | 329,379 | 35,957.1M | 9,559 |
+| OpenCode | 137,286 | 16,179.4M | 329,379 | 35,957.1M | 9,559 |
 | OpenCode 2 | 8,082 | 633.4M | 8,082 | 633.4M | 283 |
-| **Total** | **145,476** | **16,818.6M** | **337,461** | **36,590.6M** | **9,842** |
+| **Total** | **145,368** | **16,812.8M** | **337,461** | **36,590.6M** | **9,842** |
 
 _Counts combine local harness logs across installed coding assistants (OpenCode, OpenCode 2, Antigravity, agy, Claude Code, Codex, Amp, Hermes, Pi, Gemini CLI). Terminal multiplexers such as Herdr attribute usage to each underlying harness without double-counting._
 <!-- STATS-END -->
@@ -120,7 +120,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-18 20:10 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-18 21:11 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
