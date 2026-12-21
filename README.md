@@ -17,14 +17,14 @@
 
 | Metric | Yesterday | Prior 7 Days | Prior 28 Days | Prior 365 Days |
 | --- | ---: | ---: | ---: | ---: |
-| Input activity (Linux) | 0.2h | 1.5h | 14.3h | ~395h* |
-| Interactive human attention | 0.0h | 0.4h | 2.7h | 91.2h |
-| Interactive AI generation | 0.0h | 3.7h | 42.4h | 448.0h |
-| Worker-classified human attention | 0.0h | 0.0h | 20.0h | 73.6h |
-| Worker/headless AI generation | 0.5h | 33.4h | 622.1h | 1264.6h |
-| Additive observed work | 0.5h | 37.5h | 687.0h | 1,872.3h |
-| Interactive sessions | 0 | 23 | 119 | 339 |
-| Worker sessions | 39 | 490 | 4,158 | 9,753 |
+| Input activity (Linux) | 0.2h | 1.7h | 13.6h | ~388h* |
+| Interactive human attention | 0.0h | 0.4h | 2.6h | 91.2h |
+| Interactive AI generation | 0.0h | 3.2h | 39.8h | 448.0h |
+| Worker-classified human attention | 0.0h | 0.0h | 18.8h | 73.6h |
+| Worker/headless AI generation | 0.7h | 28.8h | 556.9h | 1265.3h |
+| Additive observed work | 0.7h | 32.4h | 618.1h | 1,873.0h |
+| Interactive sessions | 0 | 19 | 112 | 339 |
+| Worker sessions | 36 | 445 | 3,912 | 9,789 |
 
 _Input activity from linux-input-activity:idle-cutoff-300s; collection status: ok. Latest sample measured: terminal input only; no desktop session on this host. *365-day estimate uses observed calendar coverage._
 
@@ -32,7 +32,7 @@ _Periods are completed local calendar days ending at midnight; today is excluded
 
 _Human attention is unioned wall-clock time, so overlapping sessions are not double-counted. AI generation is additive machine work across sessions; it is not wall-clock concurrency._
 
-_AI session 365-day totals cover 73 days of local assistant session history (not extrapolated)._
+_AI session 365-day totals cover 74 days of local assistant session history (not extrapolated)._
 
 _Assistant session sources: OpenCode, OpenCode 2._
 
@@ -52,17 +52,17 @@ _550.6M total tokens processed. 96.1% cache hit rate._
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| gpt-6.1-sol | 133,537 | 312.2M | 24.7M | 15,622.1M | 0 | 98.0% | 3,102 | 632.8h |
+| gpt-6.1-sol | 133,536 | 312.2M | 24.7M | 15,622.1M | 0 | 98.0% | 3,101 | 632.8h |
 | gpt-6.3-astra | 9,087 | 26.7M | 2.2M | 641.8M | 0 | 96.0% | 538 | 30.9h |
-| gpt-6-luna | 1,464 | 28.6M | 594K | 40.5M | 0 | 58.6% | 773 | 7.6h |
+| gpt-6-luna | 1,460 | 28.6M | 593K | 40.5M | 0 | 58.6% | 769 | 7.6h |
 | gpt-5.6-sol | 107 | 437K | 14K | 7.3M | 0 | 94.4% | 2 | 0.4h |
 | gpt-6.2-sol | 13 | 196K | 1K | 411K | 0 | 67.6% | 1 | 0.0h |
 | claude-opus-5-5 | 7 | 0 | 0 | 0 | 0 | 0.0% | 7 | 0.0h |
 | gpt-6-astra | 1 | 9K | 5 | 0 | 0 | 0.0% | 1 | 0.0h |
 | gpt-6.1-terra | 1 | 9K | 5 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **144,217** | **368.2M** | **27.6M** | **16,312.3M** | **0** | **97.8%** | **4,284** | **671.8h** |
+| **Total** | **144,212** | **368.1M** | **27.6M** | **16,312.3M** | **0** | **97.8%** | **4,279** | **671.8h** |
 
-_16,708.2M total tokens processed. 97.8% cache hit rate._
+_16,708.1M total tokens processed. 97.8% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -84,9 +84,9 @@ _36,614.0M total tokens processed. 97.5% cache hit rate._
 
 | Harness | Requests (30d) | Tokens (30d) | Requests (all time) | Tokens (all time) | Sessions (all time) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| OpenCode | 136,135 | 16,074.7M | 329,938 | 35,980.5M | 9,641 |
+| OpenCode | 136,130 | 16,074.6M | 329,938 | 35,980.5M | 9,641 |
 | OpenCode 2 | 8,082 | 633.4M | 8,082 | 633.4M | 283 |
-| **Total** | **144,217** | **16,708.2M** | **338,020** | **36,614.0M** | **9,924** |
+| **Total** | **144,212** | **16,708.1M** | **338,020** | **36,614.0M** | **9,924** |
 
 _Counts combine local harness logs across installed coding assistants (OpenCode, OpenCode 2, Antigravity, agy, Claude Code, Codex, Amp, Hermes, Pi, Gemini CLI). Terminal multiplexers such as Herdr attribute usage to each underlying harness without double-counting._
 <!-- STATS-END -->
@@ -132,7 +132,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-20 23:09 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-21 00:10 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
