@@ -40,48 +40,48 @@ _Assistant session sources: OpenCode, OpenCode 2._
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| gpt-6.3-astra | 13,875 | 31.0M | 3.1M | 1,132.6M | 0 | 97.3% | 671 | 45.8h |
+| gpt-6.3-astra | 13,649 | 30.7M | 3.1M | 1,107.6M | 0 | 97.3% | 672 | 44.8h |
 | gpt-6-luna | 17 | 291K | 3K | 62K | 0 | 17.5% | 14 | 0.0h |
-| **Total** | **13,892** | **31.2M** | **3.1M** | **1,132.7M** | **0** | **97.3%** | **685** | **45.8h** |
+| **Total** | **13,666** | **31.0M** | **3.1M** | **1,107.7M** | **0** | **97.3%** | **686** | **44.9h** |
 
-_1,167.1M total tokens processed. 97.3% cache hit rate._
+_1,141.8M total tokens processed. 97.3% cache hit rate._
 
 ## AI Model Usage (last 30 days)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| gpt-6.1-sol | 51,280 | 127.0M | 9.3M | 6,069.7M | 0 | 97.9% | 1,109 | 252.4h |
-| gpt-6.3-astra | 26,189 | 65.6M | 6.3M | 2,055.8M | 0 | 96.9% | 1,380 | 89.4h |
-| gpt-6-luna | 664 | 13.0M | 213K | 12.6M | 0 | 49.3% | 435 | 2.7h |
+| gpt-6.1-sol | 50,612 | 125.1M | 9.1M | 5,981.0M | 0 | 98.0% | 1,099 | 249.7h |
+| gpt-6.3-astra | 26,282 | 65.8M | 6.3M | 2,063.5M | 0 | 96.9% | 1,385 | 89.7h |
+| gpt-6-luna | 662 | 12.8M | 209K | 12.6M | 0 | 49.6% | 433 | 2.7h |
 | gpt-5.6-sol | 179 | 733K | 23K | 22.1M | 0 | 96.8% | 1 | 0.6h |
 | claude-opus-5-5 | 2 | 0 | 0 | 0 | 0 | 0.0% | 2 | 0.0h |
-| **Total** | **78,314** | **206.5M** | **15.8M** | **8,160.4M** | **0** | **97.5%** | **2,867** | **345.1h** |
+| **Total** | **77,737** | **204.5M** | **15.7M** | **8,079.4M** | **0** | **97.5%** | **2,862** | **342.7h** |
 
-_8,382.8M total tokens processed. 97.5% cache hit rate._
+_8,299.8M total tokens processed. 97.5% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | gpt-6.1-sol | 306,853 | 749.1M | 56.2M | 33,541.7M | 0 | 97.8% | 6,895 | 1,356.8h |
-| gpt-6.3-astra | 26,189 | 65.6M | 6.3M | 2,055.8M | 0 | 96.9% | 1,380 | 89.4h |
+| gpt-6.3-astra | 26,282 | 65.8M | 6.3M | 2,063.5M | 0 | 96.9% | 1,385 | 89.7h |
 | gpt-6.1-terra | 16,875 | 69.0M | 2.3M | 1,188.1M | 0 | 94.5% | 885 | 72.4h |
 | gpt-6-luna | 4,691 | 82.7M | 1.8M | 185.5M | 0 | 69.2% | 1,934 | 20.5h |
 | gpt-5.6-sol | 596 | 2.6M | 96K | 80.3M | 0 | 96.8% | 6 | 3.7h |
 | claude-opus-5-5 | 20 | 0 | 0 | 0 | 0 | 0.0% | 20 | 0.0h |
 | gpt-6.2-sol | 13 | 196K | 1K | 411K | 0 | 67.6% | 1 | 0.0h |
 | gpt-6-astra | 6 | 104K | 2K | 0 | 0 | 0.0% | 6 | 0.0h |
-| **Total** | **355,243** | **969.6M** | **66.8M** | **37,052.1M** | **0** | **97.4%** | **10,781** | **1,542.9h** |
+| **Total** | **355,336** | **969.8M** | **66.9M** | **37,059.8M** | **0** | **97.4%** | **10,786** | **1,543.2h** |
 
-_38,088.6M total tokens processed. 97.4% cache hit rate._
+_38,096.6M total tokens processed. 97.4% cache hit rate._
 
 ## AI Harness Usage
 
 | Harness | Requests (30d) | Tokens (30d) | Requests (all time) | Tokens (all time) | Sessions (all time) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| OpenCode | 70,232 | 7,749.3M | 347,161 | 37,455.1M | 10,498 |
+| OpenCode | 69,655 | 7,666.3M | 347,254 | 37,463.1M | 10,503 |
 | OpenCode 2 | 8,082 | 633.4M | 8,082 | 633.4M | 283 |
-| **Total** | **78,314** | **8,382.8M** | **355,243** | **38,088.6M** | **10,781** |
+| **Total** | **77,737** | **8,299.8M** | **355,336** | **38,096.6M** | **10,786** |
 
 _Counts combine local harness logs across installed coding assistants (OpenCode, OpenCode 2, Antigravity, agy, Claude Code, Codex, Amp, Hermes, Pi, Gemini CLI). Terminal multiplexers such as Herdr attribute usage to each underlying harness without double-counting._
 <!-- STATS-END -->
@@ -127,7 +127,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-30 22:08 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-30 23:08 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
